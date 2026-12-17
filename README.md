@@ -49,7 +49,7 @@ src/
 ├── approx_uncertainty.py   # Monte Carlo Dropout logic
 ├── gradcam.py              # XAI heatmap generation
 main.py                     # Entry point for the pipeline
-
+```
 ## 📊 Results & Outputs
 
 The system achieves high-reliability metrics optimized for environmental monitoring, specifically focusing on reducing missed detections.
@@ -60,7 +60,7 @@ The system achieves high-reliability metrics optimized for environmental monitor
 | **Precision** | 91% |
 | **Recall (Oil Spill)** | 95% (Critical for disaster response) |
 | **F1-Score** | 93% |
-```
+
 
 ### 📈 Generated Visualizations
 The pipeline automatically exports the following to the `outputs/` directory:
