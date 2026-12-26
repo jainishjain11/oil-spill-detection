@@ -16,7 +16,7 @@ This project presents an **AI-powered oil spill detection system** that integrat
 * **Architecture:** Utilizes a pre-trained **MobileNetV2** backbone for efficient feature extraction.
 * **Fine-tuning:** Custom top layers optimized specifically for SAR image classification.
 
-### 🔹 Approximate Learning (Uncertainty Estimation)
+### 🔹 Approximate Approaches (Uncertainty Estimation)
 * **Monte Carlo Dropout:** Unlike standard "point-estimate" models, this system performs multiple forward passes with dropout enabled at inference time.
 * **Metrics:** Provides both a **Prediction Confidence** score and an **Uncertainty Score**, helping operators identify cases where the AI is "unsure."
 
